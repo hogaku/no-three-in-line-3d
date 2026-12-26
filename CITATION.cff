@@ -9,6 +9,7 @@ license: MIT
 repository-code: "https://github.com/hogaku/no-three-in-line-3d"
 url: "https://github.com/hogaku/no-three-in-line-3d"
 version: 1.0.0
+doi: 10.5281/zenodo.25668039
 date-released: 2026-12-27
 keywords:
   - no-three-in-line
@@ -22,5 +23,3 @@ abstract: >-
   Euclidean space has at most 276 points, together with independent
   C++ verification programs, Python audit scripts, recorded logs, and a rational
   certificate.
-version: 1.0.0
-doi: 10.5281/zenodo.25668039
