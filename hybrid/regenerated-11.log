@@ -1,0 +1,25 @@
+n=11 target=232 threads=6 planes=1120 catalog=regenerated near=search
+x=0 y=0 matched=194765 valid=129405 unresolved=0
+x=0 y=1 matched=71319 valid=17399 unresolved=0
+x=0 y=2 matched=59285 valid=4594 unresolved=0
+x=0 y=3 matched=44982 valid=1954 unresolved=0
+x=0 y=4 matched=29539 valid=343 unresolved=0
+x=0 y=5 matched=4844 valid=104 unresolved=0
+x=1 y=1 matched=121906 valid=23908 unresolved=0
+x=1 y=2 matched=82674 valid=10049 unresolved=0
+x=1 y=3 matched=62041 valid=3890 unresolved=0
+x=1 y=4 matched=34419 valid=827 unresolved=0
+x=1 y=5 matched=9468 valid=308 unresolved=0
+x=2 y=2 matched=102116 valid=6490 unresolved=0
+x=2 y=3 matched=113478 valid=5324 unresolved=0
+x=2 y=4 matched=63501 valid=685 unresolved=0
+x=2 y=5 matched=25596 valid=384 unresolved=0
+x=3 y=3 matched=106383 valid=3828 unresolved=0
+x=3 y=4 matched=111461 valid=1219 unresolved=0
+x=3 y=5 matched=40248 valid=728 unresolved=0
+x=4 y=4 matched=171300 valid=444 unresolved=0
+x=4 y=5 matched=59872 valid=416 unresolved=0
+x=5 y=5 matched=63472 valid=4064 unresolved=0
+matched=1572669 center=499379 valid=216363 weighted_matched=31900352 weighted_valid=3591984 pruned_z=183353 pruned_y=21183 pruned_x=11827 pruned_central=0 near_calls=2496996 near_pass=25853 deferred=2100098 retries=63045 unresolved=0
+PASS a(11) <= 231
+seconds=6.16466

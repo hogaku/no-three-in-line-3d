@@ -1,0 +1,8 @@
+PASS run-9.log signatures and log totals, matched=240677, occupied_center=131291, all_heights=3234912
+PASS run-10.log signatures and log totals, matched=1929180, occupied_center=747471, all_heights=48856816
+PASS run-11.log signatures and log totals, matched=1572669, occupied_center=499379, all_heights=31900352
+PASS run-12.log signatures and log totals, matched=46349713, occupied_center=18034537, all_heights=1283531520
+PASS regenerated-9.log signatures and log totals, matched=240677, occupied_center=131291, all_heights=3234912
+PASS regenerated-10.log signatures and log totals, matched=1929180, occupied_center=747471, all_heights=48856816
+PASS regenerated-11.log signatures and log totals, matched=1572669, occupied_center=499379, all_heights=31900352
+PASS regenerated-12.log signatures and log totals, matched=46349713, occupied_center=18034537, all_heights=1283531520

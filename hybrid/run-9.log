@@ -1,0 +1,19 @@
+n=9 target=154 threads=8 planes=368 catalog=input near=search
+x=0 y=0 matched=25761 valid=17342 unresolved=0
+x=0 y=1 matched=8460 valid=2584 unresolved=0
+x=0 y=2 matched=5292 valid=343 unresolved=0
+x=0 y=3 matched=13792 valid=452 unresolved=0
+x=0 y=4 matched=544 valid=16 unresolved=0
+x=1 y=1 matched=11638 valid=3543 unresolved=0
+x=1 y=2 matched=10206 valid=796 unresolved=0
+x=1 y=3 matched=5714 valid=478 unresolved=0
+x=1 y=4 matched=3484 valid=172 unresolved=0
+x=2 y=2 matched=16699 valid=770 unresolved=0
+x=2 y=3 matched=9709 valid=252 unresolved=0
+x=2 y=4 matched=6916 valid=24 unresolved=0
+x=3 y=3 matched=97234 valid=886 unresolved=0
+x=3 y=4 matched=8732 valid=76 unresolved=0
+x=4 y=4 matched=16496 valid=168 unresolved=0
+matched=240677 center=131291 valid=27902 weighted_matched=3234912 weighted_valid=433392 pruned_z=26739 pruned_y=1013 pruned_x=150 pruned_central=0 near_calls=52893 near_pass=1234 deferred=11524 retries=70 unresolved=0
+PASS a(9) <= 153
+seconds=0.113667

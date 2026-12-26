@@ -1,0 +1,29 @@
+name: Verify (light)
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  quick-checks:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Checksums of the Lean proof package
+        run: (cd lean && sha256sum -c SHA256SUMS)
+
+      - name: Rational certificate for the single-plane relaxation barrier
+        run: (cd hybrid/nofull && python3 relax.py)
+
+      - name: Audit recorded log signatures and totals
+        run: (cd hybrid && python3 audit.py regenerated-*.log)
+
+      - name: C++ self-test of the checker
+        run: |
+          g++ -std=c++20 -O3 -pthread hybrid/checks.cpp -o /tmp/hybrid_checks
+          (cd hybrid && /tmp/hybrid_checks)

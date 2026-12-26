@@ -1,0 +1,25 @@
+n=12 target=277 threads=8 planes=4348 catalog=input near=table
+x=0 y=0 matched=5346791 valid=3175793 unresolved=0
+x=0 y=1 matched=2786841 valid=605783 unresolved=0
+x=0 y=2 matched=2025291 valid=206176 unresolved=0
+x=0 y=3 matched=1414648 valid=79357 unresolved=0
+x=0 y=4 matched=1199815 valid=35188 unresolved=0
+x=0 y=5 matched=592382 valid=9196 unresolved=0
+x=1 y=1 matched=3401505 valid=559156 unresolved=0
+x=1 y=2 matched=2690695 valid=248984 unresolved=0
+x=1 y=3 matched=2062042 valid=105855 unresolved=0
+x=1 y=4 matched=1358452 valid=39517 unresolved=0
+x=1 y=5 matched=555032 valid=9045 unresolved=0
+x=2 y=2 matched=3372468 valid=240856 unresolved=0
+x=2 y=3 matched=2838904 valid=112345 unresolved=0
+x=2 y=4 matched=1911006 valid=36615 unresolved=0
+x=2 y=5 matched=973308 valid=10329 unresolved=0
+x=3 y=3 matched=3777680 valid=94555 unresolved=0
+x=3 y=4 matched=2447159 valid=29545 unresolved=0
+x=3 y=5 matched=1422031 valid=8742 unresolved=0
+x=4 y=4 matched=2596651 valid=22879 unresolved=0
+x=4 y=5 matched=1556789 valid=5649 unresolved=0
+x=5 y=5 matched=2020223 valid=3538 unresolved=0
+matched=46349713 center=18034537 valid=5639103 weighted_matched=1283531520 weighted_valid=115102408 pruned_z=5596403 pruned_y=40839 pruned_x=1729 pruned_central=132 near_calls=11230753 near_pass=1012088 deferred=0 retries=0 unresolved=0
+PASS a(12) <= 276
+seconds=19.6248

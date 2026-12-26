@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this proof or these verification programs, please cite them as below."
+title: "An upper bound a(12) <= 276 for the no-three-in-line problem in the 12 x 12 x 12 grid: Lean 4 proof and independent verifiers"
+type: software
+authors:
+  - family-names: Ogawa
+    given-names: Kohei
+license: MIT
+repository-code: "https://github.com/hogaku/no-three-in-line-3d"
+url: "https://github.com/hogaku/no-three-in-line-3d"
+version: 1.0.0
+date-released: 2026-12-27
+keywords:
+  - no-three-in-line
+  - discrete geometry
+  - formal proof
+  - Lean 4
+  - OEIS A399138
+abstract: >-
+  A Lean 4.24.0 formal proof that every subset of the integer grid
+  {0, ..., 11}^3 with no three distinct collinear points in ordinary
+  Euclidean space has at most 276 points, together with independent
+  C++ verification programs, Python audit scripts, recorded logs, and a rational
+  certificate.

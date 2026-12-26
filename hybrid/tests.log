@@ -1,0 +1,4 @@
+n=4 near-or-full=215 full=11 positive=1971 negative=9549 PASS
+n=5 near-or-full=872 full=32 positive=6404 negative=45596 PASS
+n=12 checked all 1492128 unordered point pairs PASS
+n=12 tested 4348 witnesses at 23 and 4348 controls at 22 PASS

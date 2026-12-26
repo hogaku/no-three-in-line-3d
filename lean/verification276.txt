@@ -1,0 +1,177 @@
+Lean 4 verification, ordinary 12 x 12 x 12 cube, upper bound 276.
+WSL2, Ubuntu 24.04, Linux x86-64. Dates are local, JST.
+Lean (version 4.24.0, x86_64-unknown-linux-gnu, commit 797c613eb9b6d4ec95db23e3e00af9ac6657f24b, Release)
+Fresh build, source modules identical to the package. Existing .oleans were not used.
+All proof modules built with -DwarningAsError=true.
+The two expensive checks and the general proofs ran concurrently.
+check276.sh runs these steps sequentially. Logs grouped by stage.
+
+=== Compiled Lean modules (lean -j4, -c); followed by leanc -DLEAN_EXPORTING -O3 -fPIC -shared -o Main.so *.c ===
+02:33:12
+Planes
+02:33:13
+Coverage
+02:33:13
+NoThreeInCube
+'NoThreeInCube.a9_ge_117' depends on axioms: [propext, Classical.choice, Quot.sound]
+02:34:17
+Layers
+02:34:19
+Geo
+02:34:20
+Five
+02:34:20
+Profile
+02:34:20
+Bans
+02:34:21
+Capacity
+02:34:21
+Catalog
+02:34:22
+Near
+02:34:22
+Space
+02:34:32
+CrossCodes
+02:34:33
+CrossIndex
+02:34:33
+CrossBan
+02:34:33
+CrossTest
+Pool12, NearMasks built without native compilation.
+
+=== General theorems (lean -j2) ===
+02:37:38
+Exact
+02:37:39
+Columns
+02:37:41
+CatalogProof
+02:37:49
+NearRows
+02:37:50
+NearCap
+02:37:57
+Reflections
+02:37:57
+NearProof
+02:38:04
+Normalize
+02:38:06
+CrossBanProof
+02:38:07
+CrossIndexProof
+02:38:16
+CrossQuota
+02:38:17
+CrossGeo
+Sun Dec 27 02:38:21 JST 2026
+BUILT
+CrossProof
+Assemble276
+'FullPlanes.assemble276' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FullPlanes.Cross.run_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FullPlanes.near_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FullPlanes.normalized' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+=== Extra examples, Regression276 (not a premise of the theorem) ===
+Sun Dec 27 02:41:16 JST 2026
+FullPlanes.Cross.Examples.boundary : threshold possible23 = false ∧ threshold blocked23 = true
+FullPlanes.Cross.Examples.collinear : NoThreeInCube.Collinear (8, 0, 11) (4, 3, 6) (0, 6, 1)
+FullPlanes.Cross.Examples.twoBoards :
+  have before := section3 111782804325047298944833774275882824761440;
+  have after := section3 109400827898577596926151844991491206283360;
+  clear before example23 = true ∧
+    clear after example23 = false ∧
+      clear before midCell = true ∧ clear after midCell = false ∧ clear example23 midCell = false
+
+real	0m2.617s
+user	0m2.515s
+sys	0m0.137s
+Sun Dec 27 02:41:18 JST 2026
+
+=== CheckPool12, lean -j5 --load-dynlib=./Main.so ===
+Sun Dec 27 02:37:24 JST 2026
+
+real	8m1.838s
+user	37m24.206s
+sys	0m7.034s
+Sun Dec 27 02:45:26 JST 2026
+verified 24-point boards
+Additional import check (#print axioms FullPlanes.verifiedPool12, #check FullPlanes.verifiedPool12, #eval FullPlanes.pool12.length)
+'FullPlanes.verifiedPool12' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+FullPlanes.verifiedPool12 : ((FullPlanes.masks 12).mergeSort fun a b => decide (a ≤ b)) = FullPlanes.pool12
+4348
+
+=== Run276, lean -j16 --load-dynlib=./Main.so ===
+Sun Dec 27 02:34:42 JST 2026
+START
+catalogs ready: 4348 full, 7978804 near
+indexing 7978804 masks
+testing (x,y) = (0,0)
+testing (x,y) = (0,1)
+testing (x,y) = (0,2)
+testing (x,y) = (0,3)
+testing (x,y) = (0,4)
+testing (x,y) = (0,5)
+testing (x,y) = (1,1)
+testing (x,y) = (1,2)
+testing (x,y) = (1,3)
+testing (x,y) = (1,4)
+testing (x,y) = (1,5)
+testing (x,y) = (2,2)
+testing (x,y) = (2,3)
+testing (x,y) = (2,4)
+testing (x,y) = (2,5)
+testing (x,y) = (3,3)
+testing (x,y) = (3,4)
+testing (x,y) = (3,5)
+testing (x,y) = (4,4)
+testing (x,y) = (4,5)
+testing (x,y) = (5,5)
+'FullPlanes.Cross.scan276' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+
+real	11m30.664s
+user	66m6.248s
+sys	0m40.145s
+Sun Dec 27 02:46:13 JST 2026
+END
+
+=== Final theorem and axiom audit, lean -j4 ===
+Sun Dec 27 02:46:17 JST 2026
+Lean (version 4.24.0, x86_64-unknown-linux-gnu, commit 797c613eb9b6d4ec95db23e3e00af9ac6657f24b, Release)
+Bound276
+FullPlanes.a12_le_276 (S : List Point) (nd : S.Nodup) (grid : ∀ (p : Point), p ∈ S → InGrid 12 p)
+  (nt : NoThreeCollinear S) : S.length ≤ 276
+'FullPlanes.a12_le_276' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+Audit276
+boundInCoordinates : OrdinaryCubeBound 12 276
+'FullPlanes.assemble276' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FullPlanes.verifiedPool12' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'FullPlanes.Cross.scan276' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'boundInCoordinates' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+Axiom check passed for FullPlanes.masks_complete
+Axiom check passed for FullPlanes.catalog24_correct
+Axiom check passed for FullPlanes.near_complete
+Axiom check passed for FullPlanes.normalized
+Axiom check passed for FullPlanes.badLines_safe
+Axiom check passed for FullPlanes.Cross.near_mem
+Axiom check passed for FullPlanes.Cross.full_mem
+Axiom check passed for FullPlanes.Cross.clear_ok
+Axiom check passed for FullPlanes.Cross.ruled_bound
+Axiom check passed for FullPlanes.Cross.ruled_sound
+Axiom check passed for FullPlanes.Cross.eliminate_sound
+Axiom check passed for FullPlanes.Cross.run_sound
+Axiom check passed for FullPlanes.assemble276
+Axiom check passed for FullPlanes.verifiedPool12
+Axiom check passed for FullPlanes.Cross.scan276
+Axiom check passed for FullPlanes.a12_le_276
+Axiom check passed for boundInCoordinates
+Sun Dec 27 02:46:20 JST 2026
+PASS: OrdinaryCubeBound 12 276

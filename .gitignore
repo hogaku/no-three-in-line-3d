@@ -1,0 +1,11 @@
+# Build outputs and generated data (regenerated from source)
+*.olean
+*.o
+*.obj
+*.exe
+*.so
+*.dll
+.lake/
+all.bin
+near??.bin
+.DS_Store
