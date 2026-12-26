@@ -4,6 +4,7 @@
 [![Lean](https://img.shields.io/badge/Lean-4.24.0-blue.svg)](lean/)
 [![Verify](https://github.com/hogaku/no-three-in-line-3d/actions/workflows/verify-light.yml/badge.svg)](https://github.com/hogaku/no-three-in-line-3d/actions/workflows/verify-light.yml)
 [![Code: MIT](https://img.shields.io/badge/code-MIT-green.svg)](LICENSE)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25668039.svg)](https://doi.org/10.5281/zenodo.25668039)
 
 ## Summary
 
