@@ -2,7 +2,7 @@
 
 2026年12月27日。各座標が0から11の整数である点から、同一直線上に3点がないように選べる個数の最大値を a(12) とする。通常の実空間で考え、点集合に対称性を仮定しない。
 
-**計算結果は a(12) ≤ 276。** 同じ上界は [Lean 4 の形式証明](../lean/Bound276.lean)でも示されている。ここでの276はC++の有限計算による別系統の確認で、2実装は平面データを共用する。276点を置けたという主張、第三者による査読や世界初の主張は含まない。[Shankarの問題4.1](https://github.com/RyGuy108/conjecture-lab/blob/04fa4b882041833ee5652c2c42b277d226e382d9/papers/cube_no_three_in_line/conclusion.tex#L17-L21)と[194点の構成](https://github.com/RyGuy108/conjecture-lab/blob/74ccd0f0605661350f2f476261d0bb55c9eeb111/problems/cube_no_three_in_line/data/tabu_n12_k194.txt)を参照。
+**計算結果は a(12) ≤ 276。** 同じ上界は [Lean 4 の形式証明](../lean/Bound276.lean)でも示されている。ここでの276はC++の有限計算による別系統の確認で、2実装は平面データを共用する。276点を置けたという主張、第三者による査読や世界初の主張は含まない。[Shankarの問題4.1](https://github.com/RyGuy108/conjecture-lab/blob/04fa4b882041833ee5652c2c42b277d226e382d9/papers/cube_no_three_in_line/conclusion.tex#L17-L21)と[OEIS A399138](https://oeis.org/A399138)の既知下界179を参照。
 
 ## 何を組み合わせたか
 
