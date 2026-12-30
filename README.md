@@ -16,7 +16,7 @@ This repository gives a formal Lean 4.24.0 proof that **a(12) <= 276**, together
 |---|---|
 | Grid | 12 x 12 x 12 |
 | Trivial general upper bound | 2n^2 = 288 (each of the n^2 axis-parallel lines carries at most two points) |
-| Known lower bounds | >= 179 ([OEIS A399138](https://oeis.org/A399138)) |
+| Known lower bounds | >= 179 (Rui Chen's 179-point configuration, [a399138_2.txt](https://oeis.org/A399138/a399138_2.txt), submitted as a proposed edit to [OEIS A399138](https://oeis.org/A399138) on 2026-12-20 and not yet approved; verified here by checking all 939,929 triples) |
 | Proved upper bound | **a(12) <= 276** |
 | Single-plane LP relaxation barrier | 276, with an exact rational certificate |
 
