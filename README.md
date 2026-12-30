@@ -153,6 +153,8 @@ The general reasoning uses only `propext`, `Classical.choice` and `Quot.sound`. 
 
 Because of this, the independent C++20 verification in `hybrid/` is included as a separate check of the same bound, with its own trust base (the C++ programs, compiler, runtime and hardware). The two C++ implementations are separate programs, but they share the planar catalog data.
 
+An optional CUDA port (`hybrid/cross_cuda.cu`) is also provided as an independent GPU cross-check; the canonical verification remains the CPU C++ verifiers plus the formal Lean 4 proof, and the code state referenced by the paper is pinned at tag [`paper-v1`](../../tree/paper-v1).
+
 ## Approach and AI disclosure
 
 Inspired by human memory, recall, and reasoning over knowledge, the investigation tracked proven bounds, open gaps, and method barriers separately when choosing the next proof step. Computer-assisted search was used to construct the proof and the verification programs, and AI coding assistants were used in writing code and text. Correctness rests only on the formal Lean 4 proof and on the independent verification programs, which anyone can rerun.
